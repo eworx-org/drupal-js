@@ -374,6 +374,7 @@ Note: Modules in emphasis are the most used across the Drupal universe.
 
 #### Other
 
+- [canvas - headless](https://project.pages.drupalcode.org/canvas/headless)
 - [api_client](https://www.drupal.org/project/api_client)
 - [services](https://www.drupal.org/project/services)
 - [pdb](https://drupal.org/project/pdb)
